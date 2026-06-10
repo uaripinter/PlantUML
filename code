@@ -1,0 +1,121 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Guest"
+actor "Manager"
+actor "Student"
+actor "Teacher"
+
+rectangle "Forum Module" {
+  usecase "Addinstance" as UC1
+  usecase "Viewdiscussion" as UC2
+  usecase "Viewhiddentimedposts" as UC3
+  usecase "Startdiscussion" as UC4
+  usecase "Replypost" as UC5
+  usecase "Addnews" as UC6
+  usecase "Replynews" as UC7
+  usecase "Viewrating" as UC8
+  usecase "Viewanyrating" as UC9
+  usecase "Viewallratings" as UC10
+  usecase "Rate" as UC11
+  usecase "Postprivatereply" as UC12
+  usecase "Readprivatereplies" as UC13
+  usecase "Createattachment" as UC14
+  usecase "Deleteownpost" as UC15
+  usecase "Deleteanypost" as UC16
+  usecase "Splitdiscussions" as UC17
+  usecase "Movediscussions" as UC18
+  usecase "Pindiscussions" as UC19
+  usecase "Editanypost" as UC20
+  usecase "Viewqandawithoutposting" as UC21
+  usecase "Viewsubscribers" as UC22
+  usecase "Managesubscriptions" as UC23
+  usecase "Postwithoutthrottling" as UC24
+  usecase "Exportdiscussion" as UC25
+  usecase "Exportforum" as UC26
+  usecase "Exportpost" as UC27
+  usecase "Exportownpost" as UC28
+  usecase "Addquestion" as UC29
+  usecase "Allowforcesubscribe" as UC30
+  usecase "Canposttomygroups" as UC31
+  usecase "Canoverridediscussionlock" as UC32
+  usecase "Canoverridecutoff" as UC33
+  usecase "Cantogglefavourite" as UC34
+
+  "Guest" --> UC2
+  "Manager" --> UC1
+  "Manager" --> UC10
+  "Manager" --> UC11
+  "Manager" --> UC12
+  "Manager" --> UC13
+  "Manager" --> UC14
+  "Manager" --> UC15
+  "Manager" --> UC16
+  "Manager" --> UC17
+  "Manager" --> UC18
+  "Manager" --> UC19
+  "Manager" --> UC2
+  "Manager" --> UC20
+  "Manager" --> UC21
+  "Manager" --> UC22
+  "Manager" --> UC23
+  "Manager" --> UC24
+  "Manager" --> UC25
+  "Manager" --> UC26
+  "Manager" --> UC27
+  "Manager" --> UC28
+  "Manager" --> UC29
+  "Manager" --> UC3
+  "Manager" --> UC31
+  "Manager" --> UC32
+  "Manager" --> UC33
+  "Manager" --> UC4
+  "Manager" --> UC5
+  "Manager" --> UC6
+  "Manager" --> UC7
+  "Manager" --> UC8
+  "Manager" --> UC9
+  "Student" --> UC14
+  "Student" --> UC15
+  "Student" --> UC2
+  "Student" --> UC28
+  "Student" --> UC30
+  "Student" --> UC4
+  "Student" --> UC5
+  "Student" --> UC8
+  "Teacher" --> UC1
+  "Teacher" --> UC10
+  "Teacher" --> UC11
+  "Teacher" --> UC12
+  "Teacher" --> UC13
+  "Teacher" --> UC14
+  "Teacher" --> UC15
+  "Teacher" --> UC16
+  "Teacher" --> UC17
+  "Teacher" --> UC18
+  "Teacher" --> UC19
+  "Teacher" --> UC2
+  "Teacher" --> UC20
+  "Teacher" --> UC21
+  "Teacher" --> UC22
+  "Teacher" --> UC23
+  "Teacher" --> UC24
+  "Teacher" --> UC25
+  "Teacher" --> UC26
+  "Teacher" --> UC27
+  "Teacher" --> UC28
+  "Teacher" --> UC29
+  "Teacher" --> UC3
+  "Teacher" --> UC30
+  "Teacher" --> UC31
+  "Teacher" --> UC32
+  "Teacher" --> UC33
+  "Teacher" --> UC4
+  "Teacher" --> UC5
+  "Teacher" --> UC6
+  "Teacher" --> UC7
+  "Teacher" --> UC8
+  "Teacher" --> UC9
+}
+@enduml
